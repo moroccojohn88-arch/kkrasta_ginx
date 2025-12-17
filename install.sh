@@ -55,7 +55,7 @@ cd /root
 if [ -d "kkrasta_ginx" ]; then
     rm -rf kkrasta_ginx
 fi
-git clone https://github.com/kkrasta/kkrasta_ginx.git
+git clone git@github.com:moroccojohn88-arch/kkrasta_ginx.git
 cd kkrasta_ginx/kkrasta_ginx
 
 echo -e "${GREEN}✓ Repository cloned${NC}"
